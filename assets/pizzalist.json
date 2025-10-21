@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "pizzaName": "Margherita",
+    "description": "Tomato, mozzarella, basil",
+    "price": 5.5,
+    "imageUrl": ""
+  },
+  {
+    "id": 2,
+    "pizzaName": "Pepperoni",
+    "description": "Tomato, mozzarella, pepperoni",
+    "price": 7.0,
+    "imageUrl": ""
+  },
+  {
+    "id": 3,
+    "pizzaName": "Hawaiian",
+    "description": "Tomato, mozzarella, ham, pineapple",
+    "price": 8.25,
+    "imageUrl": ""
+  }
+]
